@@ -296,3 +296,59 @@ html[dir=rtl] .prog2 h3{letter-spacing:0;line-height:1.3}
 .cform textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--line);background:rgba(0,0,0,.35);color:#fff;font:inherit;resize:vertical}.cform textarea:focus-visible{outline:2px solid var(--green);outline-offset:1px}
 .cform .btn{justify-self:start}.cfnote{color:var(--mute);font-size:14px}.cferr{color:#ff8a8a}
 @media (max-width:700px){.cf2{grid-template-columns:1fr}.cform .btn{justify-self:stretch}}
+/* v12 — finitions « grande marque » (nuit du 24 déc.) */
+.logos{flex-wrap:nowrap;gap:28px;padding:18px 0 18px 28px;overflow:hidden}
+.logos .lab{flex:0 0 170px}
+.marq{flex:1;min-width:0;overflow:hidden;direction:ltr;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq .track{display:flex;gap:56px;width:max-content;animation:marq 38s linear infinite;padding-inline-end:56px}
+.marq:hover .track{animation-play-state:paused}
+.marq a{white-space:nowrap;opacity:.82;transition:opacity .2s}
+.marq a:hover{opacity:1}
+.marq img.onw{background:#fff;padding:4px;object-fit:contain}
+@keyframes marq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marq .track{animation:none;flex-wrap:wrap}}
+@media (max-width:760px){.logos{flex-direction:column;align-items:flex-start;padding:18px 0}.logos .lab{flex:none;padding-inline:20px;max-width:none}.marq{width:100%}.marq .track{gap:36px}.logos a{font-size:16px}.logos img{height:36px}}
+.duo{position:relative;border-radius:var(--r);overflow:hidden;min-height:440px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:0;padding:40px 32px;border:1px solid var(--line);isolation:isolate}
+.duo-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;filter:saturate(.9)}
+.duo:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 90% at 50% 50%,rgba(5,8,15,.55),rgba(5,8,15,.92))}
+.duo-c{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:26px 18px;border-radius:20px;background:rgba(10,16,32,.72);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 20px 50px rgba(0,0,0,.45)}
+.duo-c img{width:64px;height:64px;border-radius:16px}
+.duo-c b{font-family:var(--display);font-size:26px;direction:ltr}
+.duo-c b em{font-style:normal;color:var(--red2)}
+.duo-c small{color:var(--soft);font-size:13.5px;line-height:1.45;max-width:190px}
+.duo-c.tn{border-color:rgba(227,36,61,.45);box-shadow:0 20px 60px rgba(227,36,61,.18)}
+.duo-l{width:56px;display:flex;justify-content:center}
+.duo-l i{display:block;width:100%;height:2px;background:linear-gradient(90deg,rgba(255,255,255,.15),var(--red2),rgba(255,255,255,.15));position:relative}
+.duo-l i:after{content:"";position:absolute;left:50%;top:50%;width:10px;height:10px;border-radius:50%;background:var(--red2);transform:translate(-50%,-50%);box-shadow:0 0 0 6px rgba(255,90,110,.18)}
+@media (max-width:760px){.duo{grid-template-columns:1fr;min-height:0;padding:24px 18px;gap:0}.duo-l{width:auto;height:40px}.duo-l i{width:2px;height:100%;background:linear-gradient(180deg,rgba(255,255,255,.15),var(--red2),rgba(255,255,255,.15))}}
+.cta{position:relative;border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:30px;padding:56px 56px 0;border:1px solid rgba(69,227,162,.25);isolation:isolate}
+.cta-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.cta:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,8,15,.94) 0%,rgba(5,8,15,.78) 55%,rgba(5,8,15,.45) 100%)}
+[dir=rtl] .cta:before{background:linear-gradient(270deg,rgba(5,8,15,.94) 0%,rgba(5,8,15,.78) 55%,rgba(5,8,15,.45) 100%)}
+.cta-in{padding-bottom:56px}
+.cta h2{margin:14px 0 16px}
+.cta .lead{margin-bottom:28px;color:#dbe2ec}
+.cta .phone{align-self:end;max-width:260px;margin-inline:auto;margin-bottom:-60px}
+@media (max-width:860px){.cta{grid-template-columns:1fr;padding:34px 22px 0}.cta-in{padding-bottom:10px}.cta .phone{max-width:200px;margin-bottom:-40px}}
+.sec{padding:clamp(70px,8vw,112px) 0}
+.sec.tight{padding:44px 0}
+/* WA Patron : masquer la barre de l'écran capturé derrière le menu */
+.hero.wap>.bg{object-position:center 18%}
+.hero.wap:before{content:"";position:absolute;inset:0 0 auto 0;height:180px;z-index:-1;background:linear-gradient(180deg,var(--bg) 0%,rgba(5,8,15,.85) 45%,rgba(5,8,15,0) 100%)}
+.hproof{list-style:none;display:flex;flex-wrap:wrap;gap:10px 34px;margin:34px 0 0;padding:22px 0 0;border-top:1px solid rgba(255,255,255,.12);max-width:620px}
+.hproof li{display:flex;flex-direction:column;gap:2px;font-size:13.5px;color:var(--mute)}
+.hproof b{font-family:var(--display);font-size:20px;color:var(--txt);letter-spacing:-.01em}
+.phone.hp{overflow:visible}
+.float{position:absolute;z-index:3;display:flex;align-items:center;gap:10px;background:rgba(12,18,34,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:12px 16px;font-size:13.5px;font-weight:700;white-space:nowrap;box-shadow:0 18px 40px rgba(0,0,0,.5);animation:flt 6s ease-in-out infinite}
+.float i{width:9px;height:9px;border-radius:50%;background:var(--green);box-shadow:0 0 0 5px rgba(69,227,162,.18)}
+.float.f1{top:22%;inset-inline-start:-120px}
+.float.f2{bottom:16%;inset-inline-end:-70px;flex-direction:column;align-items:flex-start;gap:0;animation-delay:-3s}
+.float.f2 b{font-family:var(--display);font-size:24px;color:var(--green)}
+.float.f2 span{font-weight:400;color:var(--soft);font-size:12.5px}
+@keyframes flt{50%{transform:translateY(-8px)}}
+@media (prefers-reduced-motion:reduce){.float{animation:none}}
+@media (max-width:1180px){.float.f1{inset-inline-start:-60px}.float.f2{inset-inline-end:-30px}}
+.hproof{border-top:0;position:relative;padding-top:24px}
+.hproof:before{content:"";position:absolute;top:0;inset-inline:0;height:1px;background:linear-gradient(90deg,rgba(255,255,255,.18),rgba(255,255,255,0))}
+[dir=rtl] .hproof:before{background:linear-gradient(270deg,rgba(255,255,255,.18),rgba(255,255,255,0))}
+.float.f1{top:3%;inset-inline-start:-110px}
