@@ -444,3 +444,37 @@ html[dir=rtl] .prog2 h3{letter-spacing:0;line-height:1.3}
 .zoom{position:fixed;inset:0;z-index:100;background:rgba(3,6,12,.92);display:flex;align-items:center;justify-content:center;padding:24px;cursor:zoom-out}
 .zoom img{max-width:min(1400px,96vw);max-height:92vh;border-radius:14px;box-shadow:0 40px 120px rgba(0,0,0,.7)}
 .btn.gold{background:#F5BE54;color:#1a1204}
+/* v14 — 2e passage ChatGPT */
+h1,h2,.h1b{text-wrap:balance}
+.h1b{max-width:11ch}
+html[lang=ar] .h1b,[dir=rtl] .h1b{max-width:none}
+.logos{padding:30px 0}
+.marq .track.bstrip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;align-items:center;justify-items:center;width:100%}
+.bstrip a{white-space:nowrap;font-size:16px;gap:10px}
+.bstrip img{height:28px!important;width:28px;object-fit:contain}
+@media (max-width:1100px){.marq .track.bstrip{grid-template-columns:repeat(3,1fr);row-gap:24px}}
+@media (max-width:540px){.marq .track.bstrip{grid-template-columns:repeat(2,1fr);gap:20px 12px;justify-items:start;padding-inline:20px}.bstrip a{font-size:15px}}
+.card .in p{font-size:17px;line-height:1.5}
+.mosaic.dj{grid-template-rows:380px}
+.foot .fam{display:none}
+.demo-cap,.browser figcaption{font-size:14px!important;color:#c9d2e3!important;margin-top:14px;display:flex;align-items:center;gap:8px}
+.demo-cap:before,.browser figcaption:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none}
+.browser.zm{position:relative}
+.zbtn{position:absolute;top:8px;inset-inline-end:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;background:rgba(10,14,24,.78);color:#fff;border:1px solid #ffffff2a;border-radius:999px;padding:6px 12px;font:600 13px var(--body,inherit);cursor:pointer}
+.zbtn svg{width:14px;height:14px}
+.zbtn:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.browser.zm img{cursor:zoom-in}
+.split.cap{row-gap:72px}
+@media (max-width:900px){
+ .hero:has(.hp) .wrap{display:flex;flex-direction:column}
+ .hero:has(.hp) .wrap>div:first-child{display:contents}
+ .hero:has(.hp) .hp{order:5;margin:6px auto 0}
+ .hero:has(.hp) .hproof{order:6;margin-top:22px}
+ .stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important}
+ .stats .stat b{font-size:26px!important;white-space:nowrap}
+ .nutri .cvis{overflow:hidden;padding-inline:8px}
+ .nutri .cvis>*{max-width:100%}
+ .split.cap{row-gap:48px}
+}
+@media (max-width:900px){.hero:has(.hp) .wrap{align-items:flex-start}.hero:has(.hp) .hp{align-self:center}}
+@media (max-width:540px){.bstrip a{font-size:14px;white-space:normal;line-height:1.2;gap:8px}.bstrip img{height:24px!important;width:24px}.hproof li:nth-child(2) b{font-size:15px;white-space:nowrap}}
