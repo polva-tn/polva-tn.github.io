@@ -1,9 +1,9 @@
-/* POLVA TN — langue (français / tunisien) et menu mobile */
+/* POLVA TN — langue (français / anglais / tunisien) et menu mobile */
 {
   const root = document.documentElement;
   const setLang = (l) => {
     root.dataset.lang = l;
-    root.lang = l === 'tn' ? 'ar-TN' : 'fr';
+    root.lang = l === 'tn' ? 'ar-TN' : l;
     root.dir = l === 'tn' ? 'rtl' : 'ltr';
     document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.set === l)));
     try { localStorage.setItem('polvatn-lang', l); } catch (e) {}
@@ -11,7 +11,7 @@
   };
   let start = 'fr';
   try { start = new URLSearchParams(location.search).get('lang') || localStorage.getItem('polvatn-lang') || 'fr'; } catch (e) {}
-  setLang(start === 'tn' ? 'tn' : 'fr');
+  setLang(['tn', 'en'].includes(start) ? start : 'fr');
   document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.set)));
   const burger = document.querySelector('.burger');
   const nav = document.querySelector('.nav');
@@ -36,18 +36,19 @@ try { const q = new URLSearchParams(location.search); if (q.get('utm_source')) l
     const io = new IntersectionObserver((es) => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
     els.forEach(el => io.observe(el));
   } else els.forEach(el => el.classList.add('in'));
-  const shots = () => { const ar = document.documentElement.dataset.lang === 'tn';
-    document.querySelectorAll('img[data-shot]').forEach(i => { const s = `assets/img/app/${i.dataset.shot}-${ar ? 'ar' : 'fr'}.webp`; if (!i.src.endsWith(s)) i.src = (i.getAttribute('src').startsWith('../') ? '../' : '') + s; }); };
+  const shots = () => { const L = document.documentElement.dataset.lang, sx = L === 'tn' ? 'ar' : L === 'en' ? 'en' : 'fr';
+    document.querySelectorAll('img[data-shot]').forEach(i => { const s = `assets/img/app/${i.dataset.shot}-${sx}.webp`; if (!i.src.endsWith(s)) i.src = (i.getAttribute('src').startsWith('../') ? '../' : '') + s; }); };
   document.addEventListener('langchange', shots); shots();
 }
 
 /* Offres pas encore ouvertes : « Disponible bientôt » au clic, aucune commande */
 document.querySelectorAll('[data-soon]').forEach(b => b.addEventListener('click', () => {
-  const tn = document.documentElement.dataset.lang === 'tn';
+  const M = { fr: ['Disponible bientôt. Écris-nous et nous te préviendrons du lancement.', 'Disponible bientôt'],
+    en: ['Coming soon. Write to us and we’ll let you know at launch.', 'Coming soon'],
+    tn: ['قريب يكون متوفّر. ابعثلنا إيمايل ونعلموك كي يخرج.', 'قريب'] };
   const m = document.querySelector('.soon-msg');
-  const txt = tn ? 'قريب يكون متوفّر. ابعثلنا إيمايل ونعلموك كي يخرج.' : 'Disponible bientôt. Écris-nous et nous te préviendrons du lancement.';
-  if (m) { m.textContent = txt; m.className = 'note soon-msg ok'; }
-  b.querySelectorAll('[data-l]').forEach(s => { s.textContent = s.dataset.l === 'tn' ? 'قريب' : 'Disponible bientôt'; });
+  if (m) { m.textContent = (M[document.documentElement.dataset.lang] || M.fr)[0]; m.className = 'note soon-msg ok'; }
+  b.querySelectorAll('[data-l]').forEach(s => { s.textContent = (M[s.dataset.l] || M.fr)[1]; });
 }));
 
 /* Guide d'installation : Android / iPhone (iPhone choisi d'office sur un iPhone) */
@@ -56,4 +57,10 @@ document.querySelectorAll('[data-soon]').forEach(b => b.addEventListener('click'
   const show = (os) => { tabs.forEach(b => b.setAttribute('aria-selected', String(b.dataset.os === os))); document.querySelectorAll('.isteps').forEach(g => g.hidden = g.dataset.os !== os); };
   tabs.forEach(b => b.addEventListener('click', () => show(b.dataset.os)));
   if (tabs.length && /iPhone|iPad|iPod/.test(navigator.userAgent)) show('iphone');
+}
+
+/* Bouton « Choisir ma formule » fixe sur téléphone, caché en haut et dans la zone d'achat */
+{
+  const bar = document.querySelector('.cbar'), buy = document.getElementById('abonnement');
+  if (bar && buy) { const f = () => { const r = buy.getBoundingClientRect(); bar.classList.toggle('on', scrollY > 600 && !(r.top < innerHeight && r.bottom > 0)); }; addEventListener('scroll', f, { passive: true }); f(); }
 }
