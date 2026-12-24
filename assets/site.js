@@ -40,3 +40,20 @@ try { const q = new URLSearchParams(location.search); if (q.get('utm_source')) l
     document.querySelectorAll('img[data-shot]').forEach(i => { const s = `assets/img/app/${i.dataset.shot}-${ar ? 'ar' : 'fr'}.webp`; if (!i.src.endsWith(s)) i.src = (i.getAttribute('src').startsWith('../') ? '../' : '') + s; }); };
   document.addEventListener('langchange', shots); shots();
 }
+
+/* Offres pas encore ouvertes : « Disponible bientôt » au clic, aucune commande */
+document.querySelectorAll('[data-soon]').forEach(b => b.addEventListener('click', () => {
+  const tn = document.documentElement.dataset.lang === 'tn';
+  const m = document.querySelector('.soon-msg');
+  const txt = tn ? 'قريب يكون متوفّر. ابعثلنا إيمايل ونعلموك كي يخرج.' : 'Disponible bientôt. Écris-nous et nous te préviendrons du lancement.';
+  if (m) { m.textContent = txt; m.className = 'note soon-msg ok'; }
+  b.querySelectorAll('[data-l]').forEach(s => { s.textContent = s.dataset.l === 'tn' ? 'قريب' : 'Disponible bientôt'; });
+}));
+
+/* Guide d'installation : Android / iPhone (iPhone choisi d'office sur un iPhone) */
+{
+  const tabs = document.querySelectorAll('.seg [data-os]');
+  const show = (os) => { tabs.forEach(b => b.setAttribute('aria-selected', String(b.dataset.os === os))); document.querySelectorAll('.isteps').forEach(g => g.hidden = g.dataset.os !== os); };
+  tabs.forEach(b => b.addEventListener('click', () => show(b.dataset.os)));
+  if (tabs.length && /iPhone|iPad|iPod/.test(navigator.userAgent)) show('iphone');
+}
