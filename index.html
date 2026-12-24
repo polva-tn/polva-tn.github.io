@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="assets/img/polva-tn-icone-192.png">
 <link rel="preload" href="assets/fonts/cabinet-grotesk-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=10">
+<link rel="stylesheet" href="assets/site.css?v=11">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -124,6 +124,16 @@
 <div class="card rv"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/></svg></div><h3><span data-l="fr">Aide Coach Fi Jibi</span><span data-l="tn">معاونة Coach Fi Jibi</span><span data-l="en">Coach Fi Jibi help</span></h3><p><span data-l="fr">Une question sur l’app ou ton abonnement.</span><span data-l="tn">سؤال على التطبيق ولا الاشتراك.</span><span data-l="en">A question about the app or your subscription.</span></p><p style="margin-top:14px"><a class="btn o" href="mailto:support@polva.tn" dir="ltr">support@polva.tn</a> <a class="btn o" href="tel:+21651103368" dir="ltr">+216 51 103 368</a></p></div>
 <div class="card rv"><div class="ico red"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s-8-6.5-8-12a8 8 0 0 1 16 0c0 5.5-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg></div><h3><span data-l="fr">Siège</span><span data-l="tn">المقرّ</span><span data-l="en">Head office</span></h3><p><span data-l="fr">Menzel C08, La Marina<br>Houmt Souk, Djerba 4180, Tunisie</span><span data-l="tn">منزل C08، المارينا<br>حومة السوق، جربة 4180، تونس</span><span data-l="en">Menzel C08, La Marina<br>Houmt Souk, Djerba 4180, Tunisia</span></p></div>
 </div>
+<form class="card form cform rv" id="cform" novalidate>
+<h3><span data-l="fr">Écris-nous</span><span data-l="tn">ابعثلنا</span><span data-l="en">Write to us</span></h3>
+<div class="cf2"><label><span data-l="fr">Ton nom</span><span data-l="tn">اسمك</span><span data-l="en">Your name</span><input type="text" name="nom" autocomplete="name" required></label>
+<label><span data-l="fr">Ton e-mail</span><span data-l="tn">الإيمايل متاعك</span><span data-l="en">Your e-mail</span><input type="email" name="email" autocomplete="email" dir="ltr" required></label></div>
+<fieldset><legend><span data-l="fr">Sujet</span><span data-l="tn">الموضوع</span><span data-l="en">Subject</span></legend><div class="choices cfch"><label><input type="radio" name="sujet" value="Coach Fi Jibi (app, abonnement)" checked><span><span data-l="fr">Coach Fi Jibi (app, abonnement)</span><span data-l="tn">Coach Fi Jibi (التطبيق، الاشتراك)</span><span data-l="en">Coach Fi Jibi (app, subscription)</span></span></label><label><input type="radio" name="sujet" value="WA Patron"><span><span data-l="fr">WA Patron</span><span data-l="tn">WA Patron</span><span data-l="en">WA Patron</span></span></label><label><input type="radio" name="sujet" value="Commande ou paiement"><span><span data-l="fr">Commande ou paiement</span><span data-l="tn">طلبية ولا خلاص</span><span data-l="en">Order or payment</span></span></label><label><input type="radio" name="sujet" value="Partenariat, presse"><span><span data-l="fr">Partenariat, presse</span><span data-l="tn">شراكة، صحافة</span><span data-l="en">Partnership, press</span></span></label><label><input type="radio" name="sujet" value="Autre"><span><span data-l="fr">Autre</span><span data-l="tn">حاجة أخرى</span><span data-l="en">Other</span></span></label></div></fieldset>
+<label><span data-l="fr">Ton message</span><span data-l="tn">الميساج متاعك</span><span data-l="en">Your message</span><textarea name="message" rows="5" required></textarea></label>
+<p class="cferr" hidden><span data-l="fr">Remplis ton nom, ton e-mail et ton message.</span><span data-l="tn">اكتب اسمك، الإيمايل متاعك والميساج متاعك.</span><span data-l="en">Please fill in your name, e-mail and message.</span></p>
+<button class="btn" type="submit"><span data-l="fr">Envoyer le message</span><span data-l="tn">ابعث الميساج</span><span data-l="en">Send the message</span></button>
+<p class="cfnote"><span data-l="fr">Ton application e-mail s’ouvre avec ton message prêt. Il ne reste qu’à l’envoyer.</span><span data-l="tn">يتحلّ تطبيق الإيمايل متاعك وتلقى الميساج حاضر. ما بقالك كان تبعثو.</span><span data-l="en">Your e-mail app opens with your message ready. You just have to send it.</span> <span data-l="fr">Réponse sous 48 h ouvrées.</span><span data-l="tn">نجاوبوك في ظرف 48 ساعة، أيّامات الخدمة.</span><span data-l="en">We reply within 2 working days.</span></p>
+</form>
 </div></section>
 </main>
 <footer class="foot"><div class="wrap">
@@ -157,6 +167,6 @@
 <div class="legal">© <span id="year">2026</span> POLVA TN SUARL · Houmt Souk, Djerba 4180, Tunisie · MF 1980857E/A/M/000 ·
 <span data-l="fr">POLVA TN et POLVA (France) sont deux sociétés distinctes.</span><span data-l="tn">POLVA TN و POLVA (فرنسا) زوز شركات، كل وحدة مستقلّة على الأخرى.</span><span data-l="en">POLVA TN and POLVA (France) are two separate companies.</span></div>
 </div></footer>
-<script src="assets/site.js?v=4"></script>
+<script src="assets/site.js?v=5"></script>
 </body>
 </html>
