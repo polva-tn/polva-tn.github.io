@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="assets/img/polva-tn-icone-192.png">
 <link rel="preload" href="assets/fonts/cabinet-grotesk-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/satoshi-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css?v=12">
+<link rel="stylesheet" href="assets/site.css?v=13">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -21,55 +21,56 @@
 <a class="brand" href="index.html" aria-label="POLVA TN, accueil"><img src="assets/img/polva-tn-icone-192.png" alt="" width="36" height="36"><span>POLVA <b>TN</b></span></a>
 <button class="burger" aria-label="Menu" aria-expanded="false">☰</button>
 <nav class="nav" aria-label="Navigation principale"><a href="index.html"><span data-l="fr">Accueil</span><span data-l="tn">الرئيسية</span><span data-l="en">Home</span></a><a href="coach.html"><span data-l="fr">Coach Fi Jibi</span><span data-l="tn">Coach Fi Jibi</span><span data-l="en">Coach Fi Jibi</span></a><a href="wa-patron.html" aria-current=page><span data-l="fr">WA Patron</span><span data-l="tn">وا باترون</span><span data-l="en">WA Patron</span></a><a href="destination.html"><span data-l="fr">POLVA Destination</span><span data-l="tn">POLVA Destination</span><span data-l="en">POLVA Destination</span></a><a href="index.html#contact"><span data-l="fr">Contact</span><span data-l="tn">اتصل بنا</span><span data-l="en">Contact</span></a>
-<a class="btn g" href="coach.html#abonnement"><span data-l="fr">Obtenir Coach Fi Jibi</span><span data-l="tn">احصل على Coach Fi Jibi</span><span data-l="en">Get Coach Fi Jibi</span></a>
+<a class="btn gold" href="#offres"><span data-l="fr">Voir les offres</span><span data-l="tn">عرض الباقات</span><span data-l="en">See the plans</span></a>
 <div class="lang" role="group" aria-label="Langue"><button data-set="fr" aria-pressed="true">FR</button><button data-set="en" aria-pressed="false">EN</button><button data-set="tn" aria-pressed="false">العربية</button></div>
 </nav></div></header>
 <main>
 <section class="hero wap">
-<img class="bg" src="assets/img/wapatron/bureau.webp" alt="Le siège virtuel de WA Patron, vu de haut, avec les agents à leur bureau" fetchpriority="high" style="opacity:.55">
+<img class="bg" src="assets/img/wapatron/bureau.webp" alt="Le siège virtuel de WA Patron, vu de haut, avec les agents à leur bureau" fetchpriority="high">
 <div class="wrap"><div>
-<div class="row" style="gap:12px"><img src="assets/img/logos/wa-patron.svg" alt="" width="56" height="56"><span class="chip gold"><i></i><span data-l="fr">Un produit POLVA TN · Bientôt</span><span data-l="tn">منتج من POLVA TN · قريبًا</span><span data-l="en">A POLVA TN product · Coming soon</span></span></div>
+<div class="row" style="gap:12px"><img src="assets/img/logos/wa-patron.svg" alt="" width="56" height="56"><span class="chip gold"><i></i><span data-l="fr">Bureau virtuel d’agents IA · Bientôt</span><span data-l="tn">مكتب افتراضي لوكلاء الذكاء الاصطناعي · قريبًا</span><span data-l="en">Virtual office of AI agents · Coming soon</span></span></div>
 <h1>WA Patron<br><span style="color:var(--gold)" data-l="fr">Ta boîte, pilotée comme un jeu.</span><span style="color:var(--gold)" data-l="tn">شركتك، تُديرها كأنها لعبة.</span></h1>
-<p class="lead"><span data-l="fr">Une équipe d’agents travaille pour toi : elle relance les factures, prépare la TVA, écrit tes posts, suit tes clients. Toi, tu fais le tour de ton siège et tu valides d’un clic.</span><span data-l="tn">فريق من مساعدي الذكاء الاصطناعي يعمل لصالحك: يتابع تحصيل الفواتير، ويُعدّ تصريح TVA، ويكتب منشوراتك، ويتابع عملاءك. وأنت تتجوّل في مقرّ شركتك وتعتمد ما تراه مناسبًا بنقرة واحدة.</span><span data-l="en">A team of agents works for you: it chases invoices, prepares VAT, writes your posts and follows up your clients. You walk around your office and approve with one click.</span></p>
+<p class="lead"><span data-l="fr">Tes agents préparent les relances, les devis et les publications. Tu fais le tour de ton bureau virtuel et tu valides leurs propositions.</span><span data-l="tn">يُعدّ وكلاؤك رسائل المتابعة وعروض الأسعار والمنشورات. تتجوّل في مكتبك الافتراضي وتوافق على مقترحاتهم.</span><span data-l="en">Your agents prepare reminders, quotes and posts. You walk around your virtual office and approve their proposals.</span></p>
 <div class="row"><a class="btn w" href="#offres"><span data-l="fr">Voir les offres en dinars</span><span data-l="tn">عرض الباقات بالدينار</span><span data-l="en">See the offers in dinars</span></a><a class="btn o" href="#comment"><span data-l="fr">Comment ça marche</span><span data-l="tn">كيف يعمل؟</span><span data-l="en">How it works</span></a></div>
 </div></div>
 </section>
 
-<section class="sec"><div class="glow" style="background:var(--gold);top:0;inset-inline-end:-250px"></div><div class="wrap">
+
+
+<section class="sec alt" id="comment"><div class="wrap">
+<div class="split cap rv" style="margin-bottom:60px">
+<div class="stack"><span class="eyebrow"><span data-l="fr">À valider</span><span data-l="tn">بانتظار موافقتك</span><span data-l="en">To approve</span></span>
+<h2><span data-l="fr">Tu lis, tu valides, c’est parti.</span><span data-l="tn">تقرأ، توافق، ويبدأ التنفيذ.</span><span data-l="en">You read, you approve, it’s done.</span></h2>
+<p class="lead"><span data-l="fr">Chaque matin, tes décisions t’attendent au même endroit : « Oui, envoie », « Attendre une semaine » ou « Répondre autrement ».</span><span data-l="tn">كل صباح، تجد كل ما يتطلّب قرارك في مكان واحد: «نعم، أرسل»، أو «الانتظار أسبوعًا»، أو «الردّ بطريقة أخرى».</span><span data-l="en">Every morning, your decisions wait for you in one place: “Yes, send it”, “Wait a week” or “Reply differently”.</span></p></div>
+<div><figure class="photo" style="border:1px solid var(--line)"><img src="assets/img/wapatron/valider.webp" alt="Écran « Ce qui attend ta décision »" loading="lazy"></figure><p class="note" style="margin-top:12px"><span data-l="fr">Captures de la démo, avec une entreprise fictive. La version tunisienne sera en français, en anglais et en arabe.</span><span data-l="tn">لقطات من النسخة التجريبية باستخدام شركة افتراضية. ستتوفر النسخة التونسية بالفرنسية والإنجليزية والعربية.</span><span data-l="en">Screens from the demo, with a fictitious company. The Tunisian version will be in French, English and Arabic.</span></p></div>
+</div>
+<div class="split cap rev rv" style="margin-bottom:60px">
+<div class="stack"><span class="eyebrow"><span data-l="fr">Pilotage</span><span data-l="tn">إدارة الأعمال</span><span data-l="en">Control room</span></span>
+<h2><span data-l="fr">Ta semaine en une phrase.</span><span data-l="tn">أسبوعك في جملة واحدة.</span><span data-l="en">Your week in one sentence.</span></h2>
+<p class="lead"><span data-l="fr">Rendez-vous, dates limites, échéances fiscales : la route de ta boîte, dans l’ordre où tout arrive.</span><span data-l="tn">المواعيد، والآجال النهائية، والاستحقاقات الجبائية. كل ما ينتظر شركتك مرتّبًا حسب التسلسل الزمني.</span><span data-l="en">Meetings, deadlines, tax dates: your business’s road ahead, in the order things happen.</span></p></div>
+<figure class="photo" style="border:1px solid var(--line)"><img src="assets/img/wapatron/pilotage.webp" alt="Écran de pilotage" loading="lazy"></figure>
+</div>
+<div class="split cap rv">
+<div class="stack"><span class="eyebrow"><span data-l="fr">Recruter</span><span data-l="tn">التوظيف</span><span data-l="en">Hire</span></span>
+<h2><span data-l="fr">Un nouvel agent en 2 minutes.</span><span data-l="tn">مساعد جديد في غضون دقيقتين.</span><span data-l="en">A new agent in 2 minutes.</span></h2>
+<p class="lead"><span data-l="fr">Finances, juridique, réseaux sociaux, subventions, site web : tu ajoutes le poste dont tu as besoin.</span><span data-l="tn">الشؤون المالية، والشؤون القانونية، وشبكات التواصل الاجتماعي، والمنح، والموقع الإلكتروني. أضف الوظيفة التي تحتاج إليها.</span><span data-l="en">Finance, legal, social media, grants, website: add the role you need.</span></p></div>
+<figure class="photo" style="border:1px solid var(--line)"><img src="assets/img/wapatron/recruter.webp" alt="Écran « Recrute un agent »" loading="lazy"></figure>
+</div>
+</div></section>
+
+<section class="sec"><div class="wrap">
 <div class="head rv"><span class="eyebrow"><span data-l="fr">Ton équipe</span><span data-l="tn">فريقك</span><span data-l="en">Your team</span></span>
-<h2><span data-l="fr">Des postes, pas des gadgets.</span><span data-l="tn">وظائف حقيقية، لا مجرّد أدوات.</span><span data-l="en">Real roles, not gadgets.</span></h2>
+<h2><span data-l="fr">Qui travaille pour toi ?</span><span data-l="tn">من يعمل لحسابك؟</span><span data-l="en">Who works for you?</span></h2>
 <p class="lead"><span data-l="fr">Chaque agent tient un poste, comme un collaborateur. Il prépare, il propose, il ne décide jamais seul : rien ne part sans ton oui.</span><span data-l="tn">يتولّى كل مساعد وظيفة محدّدة، شأنه شأن أي موظف. يُعدّ ويقترح، ولا يتّخذ أي قرار بمفرده. لا يُرسل أي شيء دون موافقتك.</span><span data-l="en">Each agent holds a role, like a colleague. It prepares, it proposes, it never decides alone: nothing goes out without your yes.</span></p></div>
 <div class="cards">
-<div class="card rv"><div class="ico" style="background:rgba(245,185,64,.14);color:var(--gold)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><h3><span data-l="fr">Finances</span><span data-l="tn">الشؤون المالية</span><span data-l="en">Finance</span></h3><p><span data-l="fr">Trésorerie, factures en retard, relances, échéances fiscales.</span><span data-l="tn">السيولة، والفواتير المتأخرة، والتذكير بالسداد، والمواعيد الجبائية.</span><span data-l="en">Cash, late invoices, reminders, tax deadlines.</span></p></div>
+<div class="card rv"><div class="ico" style="background:rgba(245,185,64,.14);color:var(--gold)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h13v4"/><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M16 13.5h2"/></svg></div><h3><span data-l="fr">Finances</span><span data-l="tn">الشؤون المالية</span><span data-l="en">Finance</span></h3><p><span data-l="fr">Trésorerie, factures en retard, relances, échéances fiscales.</span><span data-l="tn">السيولة، والفواتير المتأخرة، والتذكير بالسداد، والمواعيد الجبائية.</span><span data-l="en">Cash, late invoices, reminders, tax deadlines.</span></p></div>
 <div class="card rv"><div class="ico" style="background:rgba(245,185,64,.14);color:var(--gold)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 15l4-4 3 3 5-6"/></svg></div><h3><span data-l="fr">Ventes</span><span data-l="tn">المبيعات</span><span data-l="en">Sales</span></h3><p><span data-l="fr">Prospects, propositions, relances clients, devis prêts à envoyer.</span><span data-l="tn">العملاء المحتملون، والعروض التجارية، ومتابعة العملاء، وعروض الأسعار الجاهزة للإرسال.</span><span data-l="en">Leads, proposals, client follow-ups, quotes ready to send.</span></p></div>
 <div class="card rv"><div class="ico" style="background:rgba(245,185,64,.14);color:var(--gold)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H5l-1 4z"/></svg></div><h3><span data-l="fr">Marketing et réseaux</span><span data-l="tn">التسويق وشبكات التواصل الاجتماعي</span><span data-l="en">Marketing and social media</span></h3><p><span data-l="fr">Posts de la semaine, visuels, réponses aux messages.</span><span data-l="tn">منشورات الأسبوع، والتصاميم، والردود على الرسائل.</span><span data-l="en">This week’s posts, visuals, replies to messages.</span></p></div>
 <div class="card rv"><div class="ico" style="background:rgba(245,185,64,.14);color:var(--gold)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg></div><h3><span data-l="fr">Juridique</span><span data-l="tn">الشؤون القانونية</span><span data-l="en">Legal</span></h3><p><span data-l="fr">Contrats relus, échéances suivies, alertes avant signature.</span><span data-l="tn">مراجعة العقود، ومتابعة الآجال، والتنبيهات قبل التوقيع.</span><span data-l="en">Contracts reviewed, deadlines tracked, alerts before signing.</span></p></div>
 </div>
 </div></section>
 
-<section class="sec alt" id="comment"><div class="wrap">
-<div class="split rv" style="margin-bottom:60px">
-<div class="stack"><span class="eyebrow"><span data-l="fr">À valider</span><span data-l="tn">بانتظار موافقتك</span><span data-l="en">To approve</span></span>
-<h2><span data-l="fr">Tu lis, tu valides, c’est parti.</span><span data-l="tn">تقرأ، توافق، ويبدأ التنفيذ.</span><span data-l="en">You read, you approve, it’s done.</span></h2>
-<p class="lead"><span data-l="fr">Chaque matin, tes décisions t’attendent au même endroit : « Oui, envoie », « Attendre une semaine » ou « Répondre autrement ».</span><span data-l="tn">كل صباح، تجد كل ما يتطلّب قرارك في مكان واحد: «نعم، أرسل»، أو «الانتظار أسبوعًا»، أو «الردّ بطريقة أخرى».</span><span data-l="en">Every morning, your decisions wait for you in one place: “Yes, send it”, “Wait a week” or “Reply differently”.</span></p></div>
-<figure class="photo" style="border:1px solid var(--line)"><img src="assets/img/wapatron/valider.webp" alt="Écran « Ce qui attend ta décision »" loading="lazy"></figure>
-</div>
-<div class="split rev rv" style="margin-bottom:60px">
-<div class="stack"><span class="eyebrow"><span data-l="fr">Pilotage</span><span data-l="tn">إدارة الأعمال</span><span data-l="en">Control room</span></span>
-<h2><span data-l="fr">Ta semaine en une phrase.</span><span data-l="tn">أسبوعك في جملة واحدة.</span><span data-l="en">Your week in one sentence.</span></h2>
-<p class="lead"><span data-l="fr">Rendez-vous, dates limites, échéances fiscales : la route de ta boîte, dans l’ordre où tout arrive.</span><span data-l="tn">المواعيد، والآجال النهائية، والاستحقاقات الجبائية. كل ما ينتظر شركتك مرتّبًا حسب التسلسل الزمني.</span><span data-l="en">Meetings, deadlines, tax dates: your business’s road ahead, in the order things happen.</span></p></div>
-<figure class="photo" style="border:1px solid var(--line)"><img src="assets/img/wapatron/pilotage.webp" alt="Écran de pilotage" loading="lazy"></figure>
-</div>
-<div class="split rv">
-<div class="stack"><span class="eyebrow"><span data-l="fr">Recruter</span><span data-l="tn">التوظيف</span><span data-l="en">Hire</span></span>
-<h2><span data-l="fr">Un nouvel agent en 2 minutes.</span><span data-l="tn">مساعد جديد في غضون دقيقتين.</span><span data-l="en">A new agent in 2 minutes.</span></h2>
-<p class="lead"><span data-l="fr">Finances, juridique, réseaux sociaux, subventions, site web : tu ajoutes le poste dont tu as besoin.</span><span data-l="tn">الشؤون المالية، والشؤون القانونية، وشبكات التواصل الاجتماعي، والمنح، والموقع الإلكتروني. أضف الوظيفة التي تحتاج إليها.</span><span data-l="en">Finance, legal, social media, grants, website: add the role you need.</span></p></div>
-<figure class="photo" style="border:1px solid var(--line)"><img src="assets/img/wapatron/recruter.webp" alt="Écran « Recrute un agent »" loading="lazy"></figure>
-</div>
-<p class="note" style="margin-top:30px"><span data-l="fr">Captures de la démo, avec une entreprise fictive. La version tunisienne sera en français, en anglais et en arabe.</span><span data-l="tn">لقطات من النسخة التجريبية باستخدام شركة افتراضية. ستتوفر النسخة التونسية بالفرنسية والإنجليزية والعربية.</span><span data-l="en">Screens from the demo, with a fictitious company. The Tunisian version will be in French, English and Arabic.</span></p>
-</div></section>
-
-<section class="sec" id="offres"><div class="glow" style="background:var(--gold);bottom:0;inset-inline-start:-250px"></div><div class="wrap">
+<section class="sec alt" id="offres"><div class="wrap">
 <div class="head rv"><span class="eyebrow"><span data-l="fr">Les offres</span><span data-l="tn">الباقات</span><span data-l="en">The offers</span></span>
 <h2><span data-l="fr">Pensé pour les entreprises tunisiennes.</span><span data-l="tn">مصمّم خصيصًا للشركات التونسية.</span><span data-l="en">Built for Tunisian businesses.</span></h2>
 <p class="lead"><span data-l="fr">Deux façons d’avoir WA Patron. Prix en dinars, hors TVA (19 %).</span><span data-l="tn">خياران للحصول على WA Patron. الأسعار بالدينار، دون احتساب TVA (19 %).</span><span data-l="en">Two ways to get WA Patron. Prices in dinars, excluding VAT (19%).</span></p></div>
@@ -79,18 +80,18 @@
 <div class="p">29 <small>DT HT / mois</small></div><div class="per"><span data-l="fr">par mois, hors TVA, engagement de 12 mois · ou 290 DT HT pour l’année (2 mois offerts)</span><span data-l="tn">شهريًا، دون احتساب TVA، مع التزام لمدة 12 شهرًا · أو 290 DT HT سنويًا (شهران مجانًا)</span><span data-l="en">per month, excl. VAT, 12-month commitment · or 290 DT excl. VAT for the year (2 months free)</span></div>
 <ul><li><span data-l="fr">Ton siège en 3D, ton équipe d’agents, tes quêtes et tes niveaux</span><span data-l="tn">مقرّ شركتك بتقنية 3D، وفريق مساعديك، ومهمّاتك ومستوياتك</span><span data-l="en">Your 3D office, your team of agents, your quests and levels</span></li><li><span data-l="fr">Le guide pas à pas, en français, en anglais et en arabe</span><span data-l="tn">دليل إرشادي خطوة بخطوة، بالفرنسية والإنجليزية والعربية</span><span data-l="en">The step-by-step guide, in French, English and Arabic</span></li><li><span data-l="fr">Une nouvelle saison et de nouveaux agents chaque mois</span><span data-l="tn">موسم جديد ومساعدون جدد كل شهر</span><span data-l="en">A new season and new agents every month</span></li></ul>
 <p class="alert" style="margin-top:18px"><span data-l="fr">Demande un abonnement Claude (formule Pro conseillée), payé en plus par toi, en dollars. Tes données restent dans ton compte.</span><span data-l="tn">يتطلّب اشتراكًا منفصلًا في Claude (نوصي بباقة Pro)، تدفع تكلفته بالدولار. تبقى بياناتك في حسابك.</span><span data-l="en">Requires a Claude subscription (Pro plan recommended), paid separately by you, in dollars. Your data stays in your account.</span></p>
-<button class="btn o" type="button" data-soon style="width:100%;margin-top:14px"><span data-l="fr">Choisir l’abonnement</span><span data-l="tn">اختيار الاشتراك</span><span data-l="en">Choose the subscription</span></button></div>
+<button class="btn o" type="button" data-soon style="width:100%;margin-top:14px"><span data-l="fr">Être prévenu du lancement</span><span data-l="tn">أبلغني عند الإطلاق</span><span data-l="en">Get notified at launch</span></button></div>
 <div class="plan best rv" style="border-color:rgba(245,185,64,.6);background:linear-gradient(180deg,rgba(245,185,64,.1),rgba(245,185,64,.02))"><span class="tag" style="background:var(--gold)"><span data-l="fr">Prix fondateur · 10 places</span><span data-l="tn">سعر خاص للمشتركين الأوائل · 10 مقاعد</span><span data-l="en">Founder price · 10 spots</span></span><span class="chip gold"><i></i><span data-l="fr">Formule 2 · hébergée</span><span data-l="tn">الباقة 2 · مستضافة</span><span data-l="en">Plan 2 · hosted</span></span>
 <strong style="display:block;margin-top:14px;font-size:20px"><span data-l="fr">Tout compris, rien à installer</span><span data-l="tn">كل شيء مشمول، دون الحاجة إلى تثبيت أي شيء</span><span data-l="en">All included, nothing to install</span></strong>
-<div class="p">1 290 <small>DT HT / an</small></div><div class="per"><span data-l="fr">la première année, hors TVA, pour les 10 premières entreprises · ensuite 129 DT HT par mois</span><span data-l="tn">للسنة الأولى، دون احتساب TVA، لأول 10 شركات · ثم 129 DT HT شهريًا</span><span data-l="en">the first year, excl. VAT, for the first 10 businesses · then 129 DT excl. VAT per month</span></div>
+<div class="p">1 290 <small>DT HT / an</small></div><div class="per"><span data-l="fr">soit 107,50 DT HT par mois la première année, pour les 10 premières entreprises · ensuite 129 DT HT par mois</span><span data-l="tn">أي ما يعادل 107,50 DT HT شهريًا خلال السنة الأولى لأول 10 شركات · ثم 129 DT HT شهريًا</span><span data-l="en">i.e. 107.50 TND excl. VAT per month in year one, for the first 10 companies · then 129 TND excl. VAT per month</span></div>
 <ul><li><span data-l="fr">L’IA est comprise : aucun autre abonnement à payer</span><span data-l="tn">الذكاء الاصطناعي مشمول في السعر، ولا حاجة إلى دفع أي اشتراك إضافي</span><span data-l="en">AI included: no other subscription to pay</span></li><li><span data-l="fr">Tu choisis ton moteur d’IA</span><span data-l="tn">تختار محرّك الذكاء الاصطناعي الذي يناسبك</span><span data-l="en">You choose your AI engine</span></li><li><span data-l="fr">Saisons et nouveaux agents inclus, support de POLVA TN à Djerba</span><span data-l="tn">المواسم والمساعدون الجدد مشمولون، مع دعم من POLVA TN في جربة</span><span data-l="en">Seasons and new agents included, support from POLVA TN in Djerba</span></li></ul>
-<button class="btn w" type="button" data-soon style="width:100%;margin-top:22px"><span data-l="fr">Choisir la version hébergée</span><span data-l="tn">اختيار النسخة المستضافة</span><span data-l="en">Choose the hosted version</span></button></div>
+<button class="btn w" type="button" data-soon style="width:100%;margin-top:22px"><span data-l="fr">Être prévenu du lancement</span><span data-l="tn">أبلغني عند الإطلاق</span><span data-l="en">Get notified at launch</span></button></div>
 </div>
 <p class="note soon-msg" role="status" aria-live="polite" style="margin-top:18px"></p>
 <p class="note" style="margin-top:8px"><span data-l="fr">Pour être prévenu du lancement :</span><span data-l="tn">لتلقّي إشعار عند الإطلاق:</span><span data-l="en">To hear about the launch:</span> <a href="mailto:contact@polva.tn?subject=WA%20Patron" dir="ltr" style="color:var(--gold)">contact@polva.tn</a></p>
 </div></section>
 
-<section class="sec alt"><div class="wrap split">
+<section class="sec"><div class="wrap split">
 <div class="stack rv"><span class="eyebrow">WA Patron · The Boss</span>
 <h2><span data-l="fr">La version tunisienne de The Boss.</span><span data-l="tn">النسخة التونسية من The Boss.</span><span data-l="en">The Tunisian version of The Boss.</span></h2>
 <p class="lead"><span data-l="fr">WA Patron reprend The Boss, conçu par POLVA (France), avec des prix en dinars, des paiements tunisiens et un support de proximité assuré par POLVA TN depuis Djerba.</span><span data-l="tn">يستند WA Patron إلى The Boss الذي صمّمته POLVA (فرنسا)، بأسعار بالدينار ووسائل دفع تونسية ودعم محلي توفّره POLVA TN من جربة.</span><span data-l="en">WA Patron is The Boss, designed by POLVA (France), with prices in dinars, Tunisian payment methods and local support from POLVA TN in Djerba.</span></p></div>
@@ -130,6 +131,6 @@
 <div class="legal">© <span id="year">2026</span> POLVA TN SUARL · Houmt Souk, Djerba 4180, Tunisie · MF 1980857E/A/M/000 ·
 <span data-l="fr">POLVA TN et POLVA (France) sont deux sociétés distinctes.</span><span data-l="tn">POLVA TN و POLVA (فرنسا) شركتان مستقلّتان عن بعضهما.</span><span data-l="en">POLVA TN and POLVA (France) are two separate companies.</span></div>
 </div></footer>
-<script src="assets/site.js?v=5"></script>
+<script src="assets/site.js?v=6"></script>
 </body>
 </html>
