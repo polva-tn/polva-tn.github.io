@@ -261,3 +261,33 @@ html[dir=rtl] .ctxt h3{letter-spacing:0;line-height:1.25}
 @media (max-width:900px){.hero.h3 .fan .phone{display:block;width:29vw}.hero.h3 .fan .f2 .phone{width:34vw}.cvis .phone{width:54vw}.cvis .phone.s2{width:40vw;margin-inline-start:-46px}.cphoto{width:40%}}
 @media (max-width:900px){.cvis{padding-bottom:30px}.cvis .phone{width:56vw;margin-inline-start:22vw}.cvis .phone.s2{position:absolute;inset-inline-start:0;bottom:0;width:38vw;margin:0;z-index:2}.nutri .cvis .phone,.mind .cvis .phone{margin-inline-start:auto;margin-inline-end:auto}.cphoto{inset-inline-start:0}}
 .ftel{margin:14px 0 0;line-height:1.8}.ftel a{color:var(--soft)}.ftel a:hover{color:#fff}
+/* critique d'Astra (24 déc.) */
+:root{--sky:#a99bff}
+.fan .phone{width:min(260px,24vw)}.fan .f2 .phone{width:min(310px,29vw)}
+.fan .f1{transform:translate(4%,34px) rotate(-8deg);margin-inline-end:-10px}.fan .f3{transform:translate(-4%,34px) rotate(8deg);margin-inline-start:-10px}
+.fan figcaption{font:800 15px var(--display);letter-spacing:.06em;text-transform:uppercase;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.05);border:1px solid var(--line)}
+.fan .f1 figcaption{color:var(--gold)}.fan .f2 figcaption{color:var(--green)}.fan .f3 figcaption{color:var(--sky)}
+html[dir=rtl] .fan figcaption{letter-spacing:0}
+.band3{background:var(--green);color:#03140c}
+.band3 .wrap{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px 34px;padding:30px 0;font:800 clamp(22px,3.2vw,40px)/1.1 var(--display);letter-spacing:-.02em;text-align:center}
+.band3 i{font-style:normal;opacity:.55;font-size:.6em}
+.chap .num{-webkit-text-stroke:0;color:rgba(255,255,255,.07);font-size:clamp(130px,15vw,190px)}
+.ctxt h3{font-size:clamp(30px,4vw,54px)}
+.cpts li{font-size:17.5px;line-height:1.6}
+.proof{display:block;padding:0 0 0 0;border:0!important;background:none;font:800 clamp(20px,2.2vw,26px)/1.3 var(--display);padding-inline-start:20px;border-inline-start:4px solid currentColor!important}
+.sport .proof{color:var(--green)}.nutri .proof{color:var(--gold)}.mind .proof{color:var(--sky)}
+.medic{grid-column:1/-1;margin:10px 0 0;padding:14px 18px;border-radius:14px;background:rgba(169,155,255,.08);border:1px solid rgba(169,155,255,.25);color:var(--soft);font-size:15px}
+.nutri .cvis{min-height:560px}
+.cphoto{width:min(340px,58%);inset-inline-start:-6%;bottom:4%;overflow:visible;border-radius:30px}
+.cphoto img{border-radius:26px}
+.macros b{position:absolute;font:800 clamp(14px,1.4vw,17px) var(--face);padding:9px 14px;border-radius:999px;background:#0b1120;border:1px solid rgba(245,185,64,.55);color:var(--gold);box-shadow:0 12px 30px rgba(0,0,0,.5);white-space:nowrap}
+.macros .m1{top:-16px;inset-inline-start:12%}.macros .m2{top:28%;inset-inline-end:-18%}.macros .m3{bottom:22%;inset-inline-start:-12%}.macros .m4{bottom:-16px;inset-inline-end:14%}
+.prog2{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center;margin-top:20px;padding:clamp(30px,5vw,60px);border-radius:32px;background:radial-gradient(600px 400px at 80% 50%,rgba(69,227,162,.16),transparent 70%),linear-gradient(135deg,#0c1424,#070b14);border:1px solid rgba(69,227,162,.25);overflow:hidden}
+.prog2 h3{font:800 clamp(30px,4vw,52px)/1.05 var(--display);letter-spacing:-.03em;margin:14px 0 18px}
+html[dir=rtl] .prog2 h3{letter-spacing:0;line-height:1.3}
+.prog2 p{color:var(--soft);font-size:18px;margin:0 0 26px}
+.prog2 .pvis{display:flex;justify-content:center}.prog2 .phone{width:min(280px,60vw);transform:rotate(4deg) translateY(30px)}
+@media (max-width:900px){.ctxt{order:-1}.chap{padding:56px 0;gap:26px}.prog2{grid-template-columns:1fr}.nutri .cvis{min-height:0}.cphoto{width:52%}.macros b{font-size:12px;padding:6px 10px}.macros .m2{inset-inline-end:-30%}.macros .m3{inset-inline-start:-4%}.hero.h3 .fan .phone{width:27vw}.hero.h3 .fan .f2 .phone{width:33vw}.fan figcaption{font-size:11px;padding:5px 9px}}
+@media (min-width:901px){.h3 .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.h3-txt{position:relative;z-index:3}.fan .phone{width:min(225px,18.5vw)}.fan .f2 .phone{width:min(275px,22.5vw)}.mega{font-size:clamp(52px,7vw,104px)}}
+@media (max-width:900px){.cvis{justify-content:center;overflow:visible}.cvis .phone{margin-inline:auto!important;width:58vw}.cvis .phone.s2{inset-inline-start:auto;inset-inline-end:0;width:36vw}}
+@media (min-width:901px){html[dir=rtl] .mega{font-size:clamp(48px,6vw,88px)}}
