@@ -64,3 +64,4 @@ document.querySelectorAll('[data-soon]').forEach(b => b.addEventListener('click'
   const bar = document.querySelector('.cbar'), buy = document.getElementById('abonnement');
   if (bar && buy) { const f = () => { const r = buy.getBoundingClientRect(); bar.classList.toggle('on', scrollY > 600 && !(r.top < innerHeight && r.bottom > 0)); }; addEventListener('scroll', f, { passive: true }); f(); }
 }
+(function(){var f=document.getElementById('cform');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var n=f.nom.value.trim(),m=f.email.value.trim(),t=f.message.value.trim(),s=(f.querySelector('input[name=sujet]:checked')||{}).value||'Contact';var err=f.querySelector('.cferr');if(!n||!t||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){err.hidden=false;return;}err.hidden=true;var b='Nom : '+n+'\nE-mail : '+m+'\n\n'+t;location.href='mailto:contact@polva.tn?subject='+encodeURIComponent('[polva.tn] '+s)+'&body='+encodeURIComponent(b);});})();
