@@ -599,3 +599,31 @@ html[lang=ar] .h1b,[dir=rtl] .h1b{max-width:none}
  .y-veil{background:linear-gradient(180deg,rgba(7,13,11,.92) 0%,rgba(7,13,11,.55) 50%,rgba(7,13,11,.35) 100%)!important}
  .t-a,.t-b{top:118px}.t-tag{top:88px}
 }
+/* v16 corrections (2e critique) */
+.rd{font-style:normal;color:#F04452}
+.l-dark{opacity:0;filter:brightness(.55);transform:scale(1.15)}
+.pz .tv,.pz-coach,.pz-wtxt,.pz-dtxt,.pz-q,.w-panel,.d-full,.d-light,.d-phones,.y-bg,.y-step,.y-ph .sc,.t-a,.t-b,.t-cap{transition:opacity .22s ease}
+.pz-coach,.pz-wtxt,.pz-dtxt{transition:opacity .35s ease,translate .35s ease;translate:0 24px}
+.pz-coach.vis,.pz-wtxt.vis,.pz-dtxt.vis{opacity:1;translate:0 0;pointer-events:auto}
+.l-run.vis,.s-main.vis{opacity:1}
+.pz-q{opacity:0}.pz-q.vis{opacity:1}
+.w-office{opacity:1}
+.w-panel{opacity:0}.w-panel.vis{opacity:1}
+.pz-wap .pz-q{text-shadow:0 10px 60px rgba(0,0,0,.6)}
+.d-full{opacity:0;transition:opacity .5s ease}.d-full.vis{opacity:1}
+.d-open{display:none}
+.d-door,.d-full{will-change:transform}
+.d-light{opacity:0;transition:opacity .45s ease}.d-light.vis{opacity:1}
+.d-phones{opacity:0;transition:opacity .45s ease,translate .45s ease;translate:0 50px}.d-phones.vis{opacity:1;translate:0 0}
+.y-bg{opacity:0;transition:opacity .45s ease}.y-bg.vis{opacity:1}
+.y-step{opacity:0;transition:opacity .3s ease,translate .3s ease;translate:0 18px}.y-step.vis{opacity:1;translate:0 0}
+.y-ph .sc:not(:first-child){opacity:0}.y-ph .sc.vis{opacity:1}
+.t-map{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;filter:saturate(.7)}
+.t-bo{background:#fff}
+.t-a{opacity:0}.t-a.vis{opacity:1}.t-b{opacity:0}.t-b.vis{opacity:1}
+.t-cap{opacity:0;font-size:14px!important;color:#606A73!important}.t-cap.vis{opacity:1}
+.pz-intro{text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.pz-hero .pz-frame:after{background:linear-gradient(90deg,rgba(4,6,10,.85) 0%,rgba(4,6,10,.5) 40%,rgba(4,6,10,0) 68%),linear-gradient(0deg,rgba(4,6,10,.85),rgba(4,6,10,0) 55%),linear-gradient(180deg,rgba(4,6,10,.55),rgba(4,6,10,0) 22%)}
+[dir=rtl] .pz-hero .pz-frame:after{background:linear-gradient(270deg,rgba(4,6,10,.85) 0%,rgba(4,6,10,.5) 40%,rgba(4,6,10,0) 68%),linear-gradient(0deg,rgba(4,6,10,.85),rgba(4,6,10,0) 55%),linear-gradient(180deg,rgba(4,6,10,.55),rgba(4,6,10,0) 22%)}
+.pz-h1 b:first-child{font-size:1.06em}
+@media (max-width:900px){.l-port{object-position:30% 50%}.w-panel img{border-radius:14px}.d-beach{object-position:78% 40%}}
