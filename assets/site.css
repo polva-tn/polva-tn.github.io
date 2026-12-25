@@ -627,3 +627,7 @@ html[lang=ar] .h1b,[dir=rtl] .h1b{max-width:none}
 [dir=rtl] .pz-hero .pz-frame:after{background:linear-gradient(270deg,rgba(4,6,10,.85) 0%,rgba(4,6,10,.5) 40%,rgba(4,6,10,0) 68%),linear-gradient(0deg,rgba(4,6,10,.85),rgba(4,6,10,0) 55%),linear-gradient(180deg,rgba(4,6,10,.55),rgba(4,6,10,0) 22%)}
 .pz-h1 b:first-child{font-size:1.06em}
 @media (max-width:900px){.l-port{object-position:30% 50%}.w-panel img{border-radius:14px}.d-beach{object-position:78% 40%}}
+/* v16.1 : boutons jamais recouverts */
+.d-phones{pointer-events:none}
+@media (max-width:900px){.d-phones{bottom:-7svh}.d-phones img{width:auto;height:min(44svh,82vw)}.d-phones img+img{margin-inline-start:-12vw;transform:translateY(36px)}}
+h2[id]{scroll-margin-top:96px}

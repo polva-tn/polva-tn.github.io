@@ -62,7 +62,7 @@ document.querySelectorAll('[data-soon]').forEach(b => b.addEventListener('click'
 /* Bouton « Choisir ma formule » fixe sur téléphone, caché en haut et dans la zone d'achat */
 {
   const bar = document.querySelector('.cbar'), buy = document.getElementById('abonnement');
-  if (bar && buy) { const f = () => { const r = buy.getBoundingClientRect(); const hb = (document.querySelector('.hero') || document.body).getBoundingClientRect().bottom; bar.classList.toggle('on', hb < 40 && !(r.top < innerHeight && r.bottom > 0)); }; addEventListener('scroll', f, { passive: true }); f(); }
+  if (bar && buy) { const f = () => { const r = buy.getBoundingClientRect(); const hb = (document.querySelector('.hero') || document.body).getBoundingClientRect().bottom; const ft = document.querySelector('footer'); const fo = ft && ft.getBoundingClientRect().top < innerHeight; bar.classList.toggle('on', hb < 40 && !fo && !(r.top < innerHeight && r.bottom > 0)); }; addEventListener('scroll', f, { passive: true }); f(); }
 }
 (function(){var f=document.getElementById('cform');if(!f)return;f.addEventListener('submit',function(e){e.preventDefault();var n=f.nom.value.trim(),m=f.email.value.trim(),t=f.message.value.trim(),s=(f.querySelector('input[name=sujet]:checked')||{}).value||'Contact';var err=f.querySelector('.cferr');if(!n||!t||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){err.hidden=false;return;}err.hidden=true;var b='Nom : '+n+'\nE-mail : '+m+'\n\n'+t;location.href='mailto:contact@polva.tn?subject='+encodeURIComponent('[polva.tn] '+s)+'&body='+encodeURIComponent(b);});})();
 /* Agrandir une capture au clic (WA Patron) */
@@ -126,7 +126,7 @@ document.querySelectorAll('.browser.zm').forEach(function(f){var im=f.querySelec
     var z=ez(r(p,.30,.62)),sc=lp(1,3.2,z);tf(q('.d-door'),'scale('+sc+')');tf(q('.d-full'),'scale('+sc+')');
     q('.d-door').style.visibility=z>=.999?'hidden':'visible';
     tf(q('.d-beach'),'scale('+lp(1.08,1,ez(r(p,.15,.7)))+')');
-    th(q('.d-light'),p,.78);th(q('.pz-dtxt'),p,.85);th(q('.d-phones'),p,.87);
+    th(q('.d-light'),p,.76);th(q('.pz-dtxt'),p,.79);th(q('.d-phones'),p,.81);
   }
   function day(s,p){var bg=s.querySelectorAll('.y-bg'),sc=s.querySelectorAll('.y-ph .sc'),stp=s.querySelectorAll('.y-step');
     var k=p<.36?0:p<.68?1:2;
