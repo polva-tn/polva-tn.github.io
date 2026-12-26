@@ -631,3 +631,8 @@ html[lang=ar] .h1b,[dir=rtl] .h1b{max-width:none}
 .d-phones{pointer-events:none}
 @media (max-width:900px){.d-phones{bottom:-7svh}.d-phones img{width:auto;height:min(44svh,82vw)}.d-phones img+img{margin-inline-start:-12vw;transform:translateY(36px)}}
 h2[id]{scroll-margin-top:96px}
+/* Lien intelligent Coach Fi Jibi : QR code (ordinateur seulement) */
+.qrbox{margin:0;justify-self:center;text-align:center}
+.qrbox img{display:block;width:200px;height:200px;background:#fff;padding:14px;border-radius:20px;margin:0 auto 12px}
+.qrbox figcaption{font-size:14px;opacity:.75;max-width:220px}
+@media (max-width:900px){.qrbox{display:none}}
