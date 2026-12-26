@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coach Fi Jibi · POLVA TN</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/polva-tn-icone-64.png">
+<script>
+/* Lien intelligent Coach Fi Jibi (QR codes et boutons « Ouvrir l'app »).
+   STORE_ANDROID : passer à true le jour où Google Play a accepté l'app. */
+var STORE_ANDROID = false;
+var PLAY = 'https://play.google.com/store/apps/details?id=tn.polva.coachfijibi';
+var WEB = '/app/';
+var q = location.search || '';
+var android = /Android/i.test(navigator.userAgent);
+location.replace(STORE_ANDROID && android ? PLAY + (q ? '&' + q.slice(1) : '') : WEB + q);
+</script>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0b0f17;color:#e9eef6;font:16px/1.5 system-ui,sans-serif;text-align:center}a{color:#3ee08f}</style>
+</head>
+<body>
+<p>Ouverture de Coach Fi Jibi…<br><a href="/app/">Ouvrir l’app</a></p>
+</body>
+</html>
