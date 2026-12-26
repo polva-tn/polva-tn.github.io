@@ -636,3 +636,10 @@ h2[id]{scroll-margin-top:96px}
 .qrbox img{display:block;width:200px;height:200px;background:#fff;padding:14px;border-radius:20px;margin:0 auto 12px}
 .qrbox figcaption{font-size:14px;opacity:.75;max-width:220px}
 @media (max-width:900px){.qrbox{display:none}}
+/* Icône sur le téléphone (/coach#installer) */
+.icosteps{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.icostep{border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 18px;background:rgba(255,255,255,.03)}
+.icostep b{display:block;font-size:14px;letter-spacing:.02em;color:var(--green);margin-bottom:8px}
+.icostep ol{margin:0;padding-inline-start:20px;font-size:15px;line-height:1.55;opacity:.9}
+.icostep li+li{margin-top:6px}
+@media (max-width:700px){.icosteps{grid-template-columns:1fr}}
